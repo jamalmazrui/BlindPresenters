@@ -1,20 +1,20 @@
 ---
 title: "Blind Presenters"
-subtitle: "A Directory of 56 Creators of Media While Blind or Low Vision"
+subtitle: "A Directory of 57 Creators of Media While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and lead in podcasts, talks, video, broadcast, and film, with up to three of their own presentations each."
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 author: "Jamal Mazrui"
-date: "November 2026"
-version: "v1.20.0"
+date: "December 2026"
+version: "v1.21.0"
 lang: "en-US"
 toc: true
 toc-depth: 3
-abstract: "A directory of 56 blind or low-vision leaders in time-based media: podcasts, talks and keynotes, video, broadcast, and film, all from 2010 onward. Presenters are listed alphabetically by last name with their notable works and a Profiles list."
+abstract: "A directory of 57 blind or low-vision leaders in time-based media: podcasts, talks and keynotes, video, broadcast, and film, all from 2010 onward. Presenters are listed alphabetically by last name with their notable works and a Profiles list."
 keywords: [blindness, blind presenters, low vision, accessibility, podcast, keynote, video, broadcast]
 ---
 
-This directory lists 56 people who are blind or have low vision and who lead in time-based media: podcasts, talks and keynotes, video, broadcast, and film. It is meant as a resource for aspiring blind presenters and as a way to find and reach the people listed.
+This directory lists 57 people who are blind or have low vision and who lead in time-based media: podcasts, talks and keynotes, video, broadcast, and film. It is meant as a resource for aspiring blind presenters and as a way to find and reach the people listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Developers](https://jamalmazrui.github.io/BlindDevelopers/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). Two related directories list works rather than people: [Blind Apps](https://jamalmazrui.github.io/BlindApps/) and [Blind Books](https://jamalmazrui.github.io/BlindBooks/).
 
@@ -80,6 +80,7 @@ Each listed presentation belongs to its creator. This directory's own text and a
 - [Desiree Renae](#pres-renae)
 - [Mark Riccobono](#pres-riccobono)
 - [Lisa Salinger](#pres-salinger)
+- [Steve Saylor](#pres-saylor)
 - [Fredric K. Schroeder](#pres-schroeder)
 - [Steven Scott](#pres-scott)
 - [Sam Seavey](#pres-seavey)
@@ -97,8 +98,8 @@ Each listed presentation belongs to its creator. This directory's own text and a
 
 ## By the Numbers {#by-the-numbers}
 
-- 84 presentations by 56 presenters.
-- The most common kind is podcasts and audio, with 33 presentations; 5 kinds in all.
+- 86 presentations by 57 presenters.
+- The most common kind is podcasts and audio, with 34 presentations; 5 kinds in all.
 
 ## Presenters (Alphabetical by Last Name)
 
@@ -472,6 +473,16 @@ Profiles: [LinkedIn](https://www.linkedin.com/in/lisasalinger/), [Website](https
 #### [Mystic Access audio tutorials](https://mysticaccessdownloads.com/) {#work-salinger}
 Independently authored, course-length audio tutorials, including a 4.5-hour Apple Watch guide and a 5-hour VarioUltra course, alongside a sustained role co-hosting the Mystic Access podcast.
 
+### Steve Saylor {#pres-saylor}
+A Toronto game critic and accessibility consultant, legally blind from birth, whose Blind Gamer series reviews video games from a low-vision point of view; he has advised studios such as Ubisoft, Electronic Arts, and Naughty Dog.
+Profiles: [Twitch](https://twitch.tv/stevesaylor), [Wikipedia](https://en.wikipedia.org/wiki/Steve_Saylor), [YouTube](https://youtube.com/@stevesaylor)
+
+#### [Blind Gamer with Steve Saylor (2015)](https://youtube.com/@stevesaylor) {#work-blind-gamer}
+His own YouTube and Twitch series of game reviews, play sessions, and accessibility analysis, running since 2015.
+
+#### [Gaming In Sight with Steve Saylor](https://podcasts.apple.com/us/podcast/gaming-in-sight-with-steve-saylor/id1730852882) {#work-gaming-in-sight}
+His own weekly podcast, about 30 minutes long, where he and a guest discuss the week's biggest story in gaming or game accessibility.
+
 ### Fredric K. Schroeder {#pres-schroeder}
 A longtime National Federation of the Blind leader and former US Rehabilitation Services Administration commissioner who was elected president of the World Blind Union in 2016.
 
@@ -596,6 +607,7 @@ The same works grouped by kind, ordered by title within each group.
 - [Blind Abilities demo series](#work-lane-demos) — Pete Lane
 - [The Blind Chick](#work-blind-chick) — Penn Street
 - [Blind Wide Open](#work-blind-wide-open) — Christine Malec
+- [Gaming In Sight with Steve Saylor](#work-gaming-in-sight) — Steve Saylor
 - [Getting COVID-19 Tests (2021)](#work-pyyhkala-covid) — Mika Pyyhkala
 - [Going In Blind With John Stark (2026)](#work-going-in-blind) — John Stark
 - [Hadley Presents: A Conversation with the Experts](#work-enger-hadley-presents) — Ricky Enger
@@ -621,6 +633,7 @@ The same works grouped by kind, ordered by title within each group.
 
 ### Video and online series {#type-videoandonlinese}
 - [The Blind Film Critic (2011)](#work-blind-film-critic) — Tommy Edison
+- [Blind Gamer with Steve Saylor (2015)](#work-blind-gamer) — Steve Saylor
 - [The Blind Life (2013)](#work-blind-life) — Sam Seavey
 - [Cooking and Baking with Low Vision](#work-erickson-cooking-baking) — Debra Erickson
 - [How Visually Impaired Music Producers Make Awesome Music](#work-louis-supajam) — Andre "Onj" Louis
