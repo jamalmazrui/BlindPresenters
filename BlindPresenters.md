@@ -1,20 +1,20 @@
 ---
 title: "Blind Presenters"
-subtitle: "A Directory of 57 Creators of Media While Blind or Low Vision"
+subtitle: "A Directory of 58 Creators of Media While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and lead in podcasts, talks, video, broadcast, and film, with up to three of their own presentations each."
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.21.0"
+version: "v1.22.0"
 lang: "en-US"
 toc: true
 toc-depth: 3
-abstract: "A directory of 57 blind or low-vision leaders in time-based media: podcasts, talks and keynotes, video, broadcast, and film, all from 2010 onward. Presenters are listed alphabetically by last name with their notable works and a Profiles list."
+abstract: "A directory of 58 blind or low-vision leaders in time-based media: podcasts, talks and keynotes, video, broadcast, and film, all from 2010 onward. Presenters are listed alphabetically by last name with their notable works and a Profiles list."
 keywords: [blindness, blind presenters, low vision, accessibility, podcast, keynote, video, broadcast]
 ---
 
-This directory lists 57 people who are blind or have low vision and who lead in time-based media: podcasts, talks and keynotes, video, broadcast, and film. It is meant as a resource for aspiring blind presenters and as a way to find and reach the people listed.
+This directory lists 58 people who are blind or have low vision and who lead in time-based media: podcasts, talks and keynotes, video, broadcast, and film. It is meant as a resource for aspiring blind presenters and as a way to find and reach the people listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Developers](https://jamalmazrui.github.io/BlindDevelopers/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). Two related directories list works rather than people: [Blind Apps](https://jamalmazrui.github.io/BlindApps/) and [Blind Books](https://jamalmazrui.github.io/BlindBooks/).
 
@@ -34,6 +34,8 @@ This directory is English-language in scope: it relies on talks, recordings, and
 
 Each listed presentation belongs to its creator. This directory's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
+Version 1.22.0, December 2026
+
 ## Table of Contents
 
 - [By the Numbers](#by-the-numbers)
@@ -41,6 +43,7 @@ Each listed presentation belongs to its creator. This directory's own text and a
 - [Jesse Anderson](#pres-anderson)
 - [Jeff Bishop](#pres-bishop)
 - [Molly Burke](#pres-burke)
+- [Robin Christopherson](#pres-christopherson)
 - [Brandon Cole (d. 2024)](#pres-cole)
 - [Anthony Corona](#pres-corona)
 - [Scott Davert](#pres-davert)
@@ -98,8 +101,8 @@ Each listed presentation belongs to its creator. This directory's own text and a
 
 ## By the Numbers {#by-the-numbers}
 
-- 86 presentations by 57 presenters.
-- The most common kind is podcasts and audio, with 34 presentations; 5 kinds in all.
+- 87 presentations by 58 presenters.
+- The most common kind is podcasts and audio, with 35 presentations; 5 kinds in all.
 
 ## Presenters (Alphabetical by Last Name)
 
@@ -136,6 +139,13 @@ Profiles: [Website](https://www.mollyburkeofficial.com/), [Wikipedia](https://en
 
 #### [Molly Burke](https://www.mollyburkeofficial.com/) {#work-molly-burke}
 A large body of online video and public speaking on lifestyle, advocacy, and life as a blind woman.
+
+### Robin Christopherson {#pres-christopherson}
+A blind accessibility leader, Head of Digital Inclusion at AbilityNet in the United Kingdom, who hosted the daily Dot to Dot podcast and co-hosts RNIB Tech Talk.
+
+
+#### [Dot to Dot](https://tunein.com/podcasts/p961547) {#work-christopherson-dot-to-dot}
+His daily five-minute podcast of Alexa skills and tips, which ran for more than 3,300 episodes until March 2026.
 
 ### Brandon Cole (d. 2024) {#pres-cole}
 A totally blind, award-winning video game accessibility consultant whose work includes The Last of Us Part I and Part II, and a streamer, podcaster, and voice actor; he died in June 2024.
@@ -559,7 +569,7 @@ His own ACB Radio show sharing home-repair and maintenance tips for blind and lo
 
 ### Léonie Watson {#pres-watson}
 Co-founder and Director of TetraLogical, Chair of the W3C Board of Directors and co-chair of the W3C Web Applications Working Group, who has worked on the web since 1997, losing her sight along the way; based in Bristol, England.
-Profiles: [Website](https://tink.uk/), [LinkedIn](https://linkedin.com/in/lwatson), [Mastodon](https://w3c.social/@tink)
+Profiles: [LinkedIn](https://linkedin.com/in/lwatson), [Mastodon](https://w3c.social/@tink), [Website](https://tink.uk/)
 
 #### [There Is No Spoon (2025)](https://beyondtellerrand.com/events/dusseldorf-2025/speakers/leonie-watson) {#work-watson-spoon}
 A beyond tellerrand keynote in Düsseldorf on generative AI and accessibility: its errors and ethical costs, and what image and video description have opened up for blind people.
@@ -607,6 +617,7 @@ The same works grouped by kind, ordered by title within each group.
 - [Blind Abilities demo series](#work-lane-demos) — Pete Lane
 - [The Blind Chick](#work-blind-chick) — Penn Street
 - [Blind Wide Open](#work-blind-wide-open) — Christine Malec
+- [Dot to Dot](#work-christopherson-dot-to-dot) — Robin Christopherson
 - [Gaming In Sight with Steve Saylor](#work-gaming-in-sight) — Steve Saylor
 - [Getting COVID-19 Tests (2021)](#work-pyyhkala-covid) — Mika Pyyhkala
 - [Going In Blind With John Stark (2026)](#work-going-in-blind) — John Stark
