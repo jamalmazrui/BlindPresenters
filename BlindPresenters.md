@@ -1,20 +1,20 @@
 ---
 title: "Blind Presenters"
-subtitle: "A Directory of 58 Creators of Media While Blind or Low Vision"
+subtitle: "A Directory of 59 Creators of Media While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and lead in podcasts, talks, video, broadcast, and film, with up to three of their own presentations each."
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.22.0"
+version: "v1.23.0"
 lang: "en-US"
 toc: true
 toc-depth: 3
-abstract: "A directory of 58 blind or low-vision leaders in time-based media: podcasts, talks and keynotes, video, broadcast, and film, all from 2010 onward. Presenters are listed alphabetically by last name with their notable works and a Profiles list."
+abstract: "A directory of 59 blind or low-vision leaders in time-based media: podcasts, talks and keynotes, video, broadcast, and film, all from 2010 onward. Presenters are listed alphabetically by last name with their notable works and a Profiles list."
 keywords: [blindness, blind presenters, low vision, accessibility, podcast, keynote, video, broadcast]
 ---
 
-This directory lists 58 people who are blind or have low vision and who lead in time-based media: podcasts, talks and keynotes, video, broadcast, and film. It is meant as a resource for aspiring blind presenters and as a way to find and reach the people listed.
+This directory lists 59 people who are blind or have low vision and who lead in time-based media: podcasts, talks and keynotes, video, broadcast, and film. It is meant as a resource for aspiring blind presenters and as a way to find and reach the people listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Developers](https://jamalmazrui.github.io/BlindDevelopers/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). Two related directories list works rather than people: [Blind Apps](https://jamalmazrui.github.io/BlindApps/) and [Blind Books](https://jamalmazrui.github.io/BlindBooks/).
 
@@ -34,7 +34,7 @@ This directory is English-language in scope: it relies on talks, recordings, and
 
 Each listed presentation belongs to its creator. This directory's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Version 1.22.0, December 2026
+Version 1.23.0, December 2026
 
 ## Table of Contents
 
@@ -63,6 +63,7 @@ Version 1.22.0, December 2026
 - [Christine Ha](#pres-ha)
 - [Alex Hall](#pres-hall)
 - [Brian Hartgen](#pres-hartgen)
+- [Debbie Hazelton](#pres-hazelton)
 - [Michael Hingson](#pres-hingson)
 - [Satauna Howery](#pres-howery)
 - [George Kerscher](#pres-kerscher)
@@ -101,8 +102,8 @@ Version 1.22.0, December 2026
 
 ## By the Numbers {#by-the-numbers}
 
-- 87 presentations by 58 presenters.
-- The most common kind is podcasts and audio, with 35 presentations; 5 kinds in all.
+- 88 presentations by 59 presenters.
+- The most common kind is podcasts and audio, with 36 presentations; 5 kinds in all.
 
 ## Presenters (Alphabetical by Last Name)
 
@@ -310,6 +311,13 @@ A weekly Team-FM show of golden oldies from the 1950s and 1960s, with music hist
 
 #### [Brian Hartgen Talks All Things ElBraille](https://www.accessibleworld.org/podcast/tek-talk-welcomes-brian-hartgen-founder-of-hartgen-consultancy-to-discuss-the-topic-brian-hartgen-talks-all-things-elbraille/) {#work-hartgen-elbraille}
 An Accessible World Tek Talk presentation in which he discusses the ElBraille in depth.
+
+### Debbie Hazelton {#pres-hazelton}
+A minister, counselor and educator, blind since birth, who has long helped run ACB Radio and hosted its monthly interview show On the Inside Track.
+
+
+#### [On the Inside Track](https://on-the-inside-track.pinecast.co/) {#work-hazelton-on-the-inside-track}
+Her monthly ACB Radio interview show, in which guests talk about their lives, relationships and inner growth.
 
 ### Michael Hingson {#pres-hingson}
 Blind since birth; a 9/11 survivor, international keynote speaker, and bestselling author.
@@ -631,6 +639,7 @@ The same works grouped by kind, ordered by title within each group.
 - [Mystic Access audio tutorials](#work-salinger) — Lisa Salinger
 - [Mystic Access audio tutorials and podcast](#work-kim-nova) — Kim Nova
 - [The Mystic Access Podcast (2007)](#work-mystic-access-podcast) — Chris Nova
+- [On the Inside Track](#work-hazelton-on-the-inside-track) — Debbie Hazelton
 - [Penny Forward Podcast](#work-penny-forward-podcast) — Chris Peterson
 - [Reid My Mind Radio (2014)](#work-reid-my-mind) — Thomas Reid
 - [Shaun of the Shed](#work-shaun-of-the-shed) — Shaun Preece
