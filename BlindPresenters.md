@@ -1,20 +1,20 @@
 ---
 title: "Blind Presenters"
-subtitle: "A Directory of 59 Creators of Media While Blind or Low Vision"
+subtitle: "A Directory of 60 Creators of Media While Blind or Low Vision"
 description: "A directory of people who are blind or have low vision and lead in podcasts, talks, video, broadcast, and film, with up to three of their own presentations each."
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v1.23.0"
+version: "v1.24.0"
 lang: "en-US"
 toc: true
 toc-depth: 3
-abstract: "A directory of 59 blind or low-vision leaders in time-based media: podcasts, talks and keynotes, video, broadcast, and film, all from 2010 onward. Presenters are listed alphabetically by last name with their notable works and a Profiles list."
+abstract: "A directory of 60 blind or low-vision leaders in time-based media: podcasts, talks and keynotes, video, broadcast, and film, all from 2010 onward. Presenters are listed alphabetically by last name with their notable works and a Profiles list."
 keywords: [blindness, blind presenters, low vision, accessibility, podcast, keynote, video, broadcast]
 ---
 
-This directory lists 59 people who are blind or have low vision and who lead in time-based media: podcasts, talks and keynotes, video, broadcast, and film. It is meant as a resource for aspiring blind presenters and as a way to find and reach the people listed.
+This directory lists 60 people who are blind or have low vision and who lead in time-based media: podcasts, talks and keynotes, video, broadcast, and film. It is meant as a resource for aspiring blind presenters and as a way to find and reach the people listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Developers](https://jamalmazrui.github.io/BlindDevelopers/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). Two related directories list works rather than people: [Blind Apps](https://jamalmazrui.github.io/BlindApps/) and [Blind Books](https://jamalmazrui.github.io/BlindBooks/).
 
@@ -34,7 +34,7 @@ This directory is English-language in scope: it relies on talks, recordings, and
 
 Each listed presentation belongs to its creator. This directory's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Version 1.23.0, December 2026
+Version 1.24.0, December 2026
 
 ## Table of Contents
 
@@ -43,6 +43,7 @@ Version 1.23.0, December 2026
 - [Jesse Anderson](#pres-anderson)
 - [Jeff Bishop](#pres-bishop)
 - [Molly Burke](#pres-burke)
+- [Ann Chiappetta](#pres-chiappetta)
 - [Robin Christopherson](#pres-christopherson)
 - [Brandon Cole (d. 2024)](#pres-cole)
 - [Anthony Corona](#pres-corona)
@@ -102,8 +103,8 @@ Version 1.23.0, December 2026
 
 ## By the Numbers {#by-the-numbers}
 
-- 88 presentations by 59 presenters.
-- The most common kind is podcasts and audio, with 36 presentations; 5 kinds in all.
+- 89 presentations by 60 presenters.
+- The most common kind is podcasts and audio, with 37 presentations; 5 kinds in all.
 
 ## Presenters (Alphabetical by Last Name)
 
@@ -140,6 +141,13 @@ Profiles: [Website](https://www.mollyburkeofficial.com/), [Wikipedia](https://en
 
 #### [Molly Burke](https://www.mollyburkeofficial.com/) {#work-molly-burke}
 A large body of online video and public speaking on lifestyle, advocacy, and life as a blind woman.
+
+### Ann Chiappetta {#pres-chiappetta}
+A blind author and poet who hosts the FIA Author Collective podcast for Friends in Art on ACB Media.
+
+
+#### [FIA Author Collective](https://fia-author-collective.pinecast.co/) {#work-fia-author-collective}
+Her interview show on the craft of writing and the publishing world, with established authors as guests.
 
 ### Robin Christopherson {#pres-christopherson}
 A blind accessibility leader, Head of Digital Inclusion at AbilityNet in the United Kingdom, who hosted the daily Dot to Dot podcast and co-hosts RNIB Tech Talk.
@@ -626,6 +634,7 @@ The same works grouped by kind, ordered by title within each group.
 - [The Blind Chick](#work-blind-chick) — Penn Street
 - [Blind Wide Open](#work-blind-wide-open) — Christine Malec
 - [Dot to Dot](#work-christopherson-dot-to-dot) — Robin Christopherson
+- [FIA Author Collective](#work-fia-author-collective) — Ann Chiappetta
 - [Gaming In Sight with Steve Saylor](#work-gaming-in-sight) — Steve Saylor
 - [Getting COVID-19 Tests (2021)](#work-pyyhkala-covid) — Mika Pyyhkala
 - [Going In Blind With John Stark (2026)](#work-going-in-blind) — John Stark
